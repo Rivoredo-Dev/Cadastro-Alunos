@@ -108,7 +108,7 @@ public class CadastroAlunos {
 
         int semestre = 0;
 
-        while (semestre < 1 || semestre > 13) {  //Enquanto o semestre nao for digitado, fica em loop
+        while (semestre < 1 || semestre > 12) {  //Enquanto o semestre nao for digitado, fica em loop
             String entrada = this.menu.lerEntrada("Semestre: ");
 
             try {
@@ -117,7 +117,7 @@ public class CadastroAlunos {
                 semestre = 0;
             }
 
-            if (semestre < 1 || semestre > 13) {
+            if (semestre < 1 || semestre > 12) {
                 this.menu.exibirMensagem("Informe um semestre valido [1-12]\n");
             }
         }
@@ -296,7 +296,7 @@ public class CadastroAlunos {
 
         int semestre = 0;
 
-        while (semestre < 1 || semestre > 13) {
+        while (semestre < 1 || semestre > 12) {
             String entrada = this.menu.lerEntrada("Semestre: ");
 
             try {
@@ -305,7 +305,7 @@ public class CadastroAlunos {
                 semestre = 0;
             }
 
-            if (semestre < 1 || semestre > 13) {
+            if (semestre < 1 || semestre > 12) {
                 this.menu.exibirMensagem("Informe um semestre valido [1-12]\n");
             }
         }
